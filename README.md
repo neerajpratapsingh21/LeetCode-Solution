@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0031-next-permutation) |
+| [0033-search-in-rotated-sorted-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0046-permutations) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0033-search-in-rotated-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0162-find-peak-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0209-minimum-size-subarray-sum) |
