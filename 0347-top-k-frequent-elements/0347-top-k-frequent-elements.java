@@ -22,23 +22,32 @@ class Solution {
         PriorityQueue<Pair> pq =
             new PriorityQueue<>((a, b) -> {
                 if(a.f != b.f)
-                    return Integer.compare(b.f, a.f);
+                    return Integer.compare(a.f, b.f);
 
-                return Integer.compare(b.s, a.s);
+                return Integer.compare(a.s, b.s);
             });
 
         for(Map.Entry<Integer, Integer> entry : dict.entrySet()) {
             
             Pair newPair = new Pair(entry.getValue(), entry.getKey());
-            
-                pq.offer(newPair);
+                if(pq.size() >= k){
+                   if(pq.peek().f >= entry.getValue()){
+                    continue;
+                   }
+                   pq.poll();
+                   pq.offer(newPair);
+
+                }else{
+                 pq.offer(newPair);
+                }
+               
             
         }
 
         int[] result = new int[k];
         int j = 0;
 
-        while(!pq.isEmpty() && j != k) {
+        while(!pq.isEmpty()) {
             result[j++] = pq.poll().s;
         }
 
