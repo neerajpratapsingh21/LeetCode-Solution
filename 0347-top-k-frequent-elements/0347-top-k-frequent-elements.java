@@ -1,4 +1,8 @@
 class Solution {
+    // Using Max-Heap
+    // Time Complexity(Worst Case) - O(NlogN)|
+    // O(N) --> for Store freq in Map + O(NlogN) --> for Map to Max-Heap(Insert/push) + O(klogN) --> for result array (poll/pop) 
+
     public int[] topKFrequent(int[] nums, int k) {
 
         Map<Integer, Integer> dict = new HashMap<>();
