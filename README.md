@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0496-next-greater-element-i](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0500-keyboard-row) |
+| [0502-ipo](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0502-ipo) |
 | [0503-next-greater-element-ii](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0525-contiguous-array) |
@@ -175,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0502-ipo](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0594-longest-harmonious-subsequence](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0594-longest-harmonious-subsequence) |
 | [0692-top-k-frequent-words](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0692-top-k-frequent-words) |
@@ -410,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0215-kth-largest-element-in-an-array) |
 | [0239-sliding-window-maximum](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0239-sliding-window-maximum) |
 | [0347-top-k-frequent-elements](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0347-top-k-frequent-elements) |
+| [0502-ipo](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0502-ipo) |
 | [0692-top-k-frequent-words](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0692-top-k-frequent-words) |
 | [0767-reorganize-string](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0912-sort-an-array) |
@@ -459,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0402-remove-k-digits) |
 | [0435-non-overlapping-intervals](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0455-assign-cookies) |
+| [0502-ipo](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0502-ipo) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0581-shortest-unsorted-continuous-subarray) |
 | [0678-valid-parenthesis-string](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0678-valid-parenthesis-string) |
 | [0767-reorganize-string](https://github.com/neerajpratapsingh21/LeetCode-Java/tree/master/0767-reorganize-string) |
